@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+*.duckdb
+*.duckdb.wal
+data/raw/*.json
+logs/*.log
+.DS_Store
+docs/plan-*.md
+docs/production-ready-plan.md
+crypto-guide.md
+job.md
+i.ipynb
+airflow-integration.md
